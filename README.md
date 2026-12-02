@@ -17,6 +17,26 @@
 
 本公開作業では印刷・組み立て・実機適合の検証は行っていません。付属ファイルの形状は変更していません。
 
+## ライセンス / License
+
+本リポジトリのケースデータと文書は **CC0 1.0 Universal** で公開します。
+法令で認められる最大限の範囲で著作権等を放棄します。
+商用・非商用を問わず、利用・改変・複製・再配布・造形物の販売が可能です。
+クレジット表記や改変データの公開は必須ではありません。
+詳細は [LICENSE](LICENSE) と [CC0公式文書](https://creativecommons.org/publicdomain/zero/1.0/legalcode.en) を参照してください。
+第三者の特許権・商標権その他の権利を許諾するものではありません。
+
+The case files and documentation in this repository are dedicated under
+**CC0 1.0 Universal**. Commercial use, modification, redistribution and sale of
+printed parts are permitted, without an attribution or source-sharing requirement.
+See [LICENSE](LICENSE). Third-party rights, including patents and trademarks,
+are not granted by this dedication.
+
+このCC0は本リポジトリのケースデータと文書に適用され、元の基板・回路・ソフトウェアのライセンスを変更しません。
+
+This CC0 dedication covers this repository's case files and documentation,
+and does not change the licenses of upstream hardware or software.
+
 ## 免責事項
 
 本データおよび本データから製作した物品は、現状有姿（AS IS）で提供します。法令で認められる最大限の範囲において、明示・黙示を問わず、寸法精度、印刷可能性、適合性、動作、強度、耐熱性、安全性、特定目的への適合性その他一切の保証を行いません。
@@ -30,14 +50,6 @@
 MegaROMANの名称、基板、ファームウェア等の権利は各権利者に帰属します。本リポジトリはケースの6ファイルのみを配布し、元プロジェクトの基板データ、ファームウェア、ROMソフトウェアは含みません。
 
 元プロジェクトの利用条件は[公式readme.txtの「ライセンス」](https://github.com/piigaa-densetu-two-dai/MegaROMAN/blob/main/readme.txt)をご確認ください。基板・ファームウェアを使用した物品の販売、有償組み立て、関連商品の販売を目的とするMegaROMANの譲渡や組み立て代行等に制限があります。本ケースの公開は、それらの制限を変更・解除するものではありません。
-
-本公開ではケースデータに別途オープンソースライセンスを設定していません。公開されていることだけを理由に、再配布・改変物の配布・商用利用の包括的な許諾が与えられるものではありません。
-
-## 公開前のファイル確認
-
-2026-12-02に配布対象6ファイルを確認しました。STLのヘッダーと構造、3MF内の全エントリー・XMLメタデータ・ZIPコメント・画像メタデータ、およびサムネイル画像を確認し、氏名、メールアドレス、ユーザーフォルダー等の個人情報は検出されませんでした。3MFのアプリケーション名はFreeCADです。この確認は未知の埋め込み情報まで完全に不存在を保証するものではありません。
-
-SHA256SUMS.txtで配布ファイルのSHA-256を確認できます。
 
 ## English disclaimer
 
